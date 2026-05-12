@@ -1,0 +1,21 @@
+{
+  "name": "gympro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GymPro — Premium Gym Management Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "seed": "cd server && node src/db/seed.js",
+    "build": "cd client && npm run build",
+    "install:all": "cd client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "nodemailer": "^8.0.7",
+    "otp-generator": "^4.0.1"
+  }
+}
